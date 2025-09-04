@@ -1,0 +1,5 @@
+{
+  "name": "DHRUVI Healthcare Inventory Management",
+  "description": "A modern, offline-first Progressive Web App (PWA) for DHRUVI Healthcare PVT LTD to manage inventory, billing, user authentication, and more. It is designed to be fully functional without an internet connection after the initial load.",
+  "requestFramePermissions": []
+}
